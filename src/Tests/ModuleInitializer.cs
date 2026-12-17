@@ -11,6 +11,7 @@
     [ModuleInitializer]
     public static void InitializeOther()
     {
+        VerifierSettings.AddExtraSettings(_ => _.OmitTrailingIndentSpace = true);
         VerifyNServiceBus.AddSharedHeaders(
             new Dictionary<string, string>
             {
